@@ -1,0 +1,40 @@
+site_name: Manual de Redação - Jornalismo Esportivo Digital
+site_description: Hub de formação em jornalismo esportivo digital
+site_author: Tercio Nurnberg
+
+theme:
+  name: material
+  language: pt
+
+nav:
+  - 🏠 Início: index.md
+
+  - 📘 Fundamentos:
+      - O que é jornalismo esportivo: fundamentos/o-que-e.md
+      - Linguagem: fundamentos/linguagem.md
+
+  - ✍️ Redação:
+      - Estrutura da notícia: redacao/estrutura.md
+      - Pirâmide invertida: redacao/piramide.md
+      - Lead: redacao/lead.md
+      - Manchetes: redacao/manchetes.md
+
+  - 🌐 Conteúdo Digital:
+      - Redes sociais: digital/redes.md
+      - SEO: digital/seo.md
+
+  - 🎥 Cobertura:
+      - Ao vivo: cobertura/ao-vivo.md
+      - Pós-jogo: cobertura/analise.md
+      - Entrevistas: cobertura/entrevistas.md
+
+  - ⚖️ Ética:
+      - Ética: etica/etica.md
+      - Fake News: etica/fake-news.md
+      - Sensacionalismo: etica/sensacionalismo.md
+
+  - 🧩 Modelos:
+      - Estrutura completa: modelos/estrutura.md
+      - Templates: modelos/templates.md
+
+  - 📚 Glossário: glossario.md
